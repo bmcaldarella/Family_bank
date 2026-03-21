@@ -1,5 +1,6 @@
 # 💳 Family Bank — Serverless Finance App on AWS
-
+![AWS](https://img.shields.io/badge/AWS-Serverless-orange)
+![Next.js](https://img.shields.io/badge/Next.js-AppRouter-black)
 Family Bank is a **serverless financial web application** that helps users track **available money after expenses**, manage shared households, and collaborate securely — all built on **AWS**.
 
 This project demonstrates a **production-style architecture** using **Next.js + AWS (Cognito, API Gateway, Lambda, DynamoDB)**.
