@@ -126,9 +126,15 @@ Single-table design with composite keys:
 
 ---
 
+
+
 ## 📁 Project Structure
 
-
+```text
+Family_bank/
+├── web/        # Next.js frontend
+├── infra/      # AWS CDK infrastructure
+└── README.md
 ---
 
 ## 🎥 Demo Video
